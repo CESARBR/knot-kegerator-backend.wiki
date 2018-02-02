@@ -98,6 +98,8 @@ The `keg` object contains the following fields:
 
 Returns an object describing the reason.
 
+**Example**
+
 ```json
 {
   "error": "Unauthorized"
