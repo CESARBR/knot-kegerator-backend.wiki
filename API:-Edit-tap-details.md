@@ -72,7 +72,7 @@ Returns an object describing the reason.
 
 Tap not found.
 
-### Code 422 UNPROCESSABLE ENTITY
+### Code 422 (UNPROCESSABLE ENTITY)
 
 There is a problem with the entity. Returns an object describing the reason.
 
