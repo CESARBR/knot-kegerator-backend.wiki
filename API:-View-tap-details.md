@@ -68,29 +68,11 @@ The `setup` object contains the following fields:
 | beer | Object | N | The beer type |
 | keg | Object | N | The keg type |
 
-The `client` object contains the following fields:
+See [here](./API:-List-clients#code-200-ok) for the `client` object specification.
 
-| Field | Type | Optional | Description |
-| - | - | - | - |
-| id | UUID | N | The client ID |
-| name | String | N | The client name |
+See [here](./API:-List-beers#code-200-ok) for the `beer` object specification.
 
-The `beer` object contains the following fields:
-
-| Field | Type | Optional | Description |
-| - | - | - | - |
-| id | UUID | N | The beer ID |
-| name | String | N | The beer name |
-| brand | String | N | The beer brand |
-| style | String | N | The beer style |
-
-The `keg` object contains the following fields:
-
-| Field | Type | Optional | Description |
-| - | - | - | - |
-| id | UUID | N | The keg ID |
-| name | String | N | The keg name |
-| weight | Number | N | The keg weight |
+See [here](./API:-List-kegs#code-200-ok) for the `keg` object specification.
 
 ## Error response
 
