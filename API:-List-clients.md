@@ -2,11 +2,11 @@ Lists clients.
 
 ## URL
 
-    `/clients`
+  `/clients`
 
 ## Method
 
-    `GET`
+  `GET`
 
 ## Success response
 
