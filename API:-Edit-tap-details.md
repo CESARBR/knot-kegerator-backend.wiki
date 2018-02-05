@@ -50,6 +50,10 @@ Returns an object containing the tap details.
 }
 ```
 
+**Specification**
+
+See [here](./API:-View-tap-details#code-200-ok).
+
 ### Code 304 (NOT MODIFIED)
 
 The operation didn't modify the tap.
@@ -58,15 +62,7 @@ The operation didn't modify the tap.
 
 ### Code 401 (UNAUTHORIZED)
 
-Returns an object describing the reason.
-
-**Example**
-
-```json
-{
-  "error": "Unauthorized"
-}
-```
+User not authorized to perform operation.
 
 ### Code 404 (NOT FOUND)
 
