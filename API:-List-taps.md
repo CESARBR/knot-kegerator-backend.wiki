@@ -2,11 +2,11 @@ Lists taps.
 
 ## URL
 
-    `/taps`
+  `/taps`
 
 ## Method
 
-    `GET`
+  `GET`
 
 ## Success response
 
