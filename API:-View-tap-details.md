@@ -96,15 +96,7 @@ The `keg` object contains the following fields:
 
 ### Code 401 (UNAUTHORIZED)
 
-Returns an object describing the reason.
-
-**Example**
-
-```json
-{
-  "error": "Unauthorized"
-}
-```
+User not authorized to perform operation.
 
 ### Code 404 (NOT FOUND)
 
