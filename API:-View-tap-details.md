@@ -2,11 +2,11 @@ Returns details of a given tap.
 
 ## URL
 
-    `/taps/{id}`
+  `/taps/{id}`
 
 ## Method
 
-    `GET`
+  `GET`
 
 ## URL Parameters
 
