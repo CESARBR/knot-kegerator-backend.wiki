@@ -2,11 +2,11 @@ Edit details of a given tap.
 
 ## URL
 
-    `/taps/{id}`
+  `/taps/{id}`
 
 ## Method
 
-    `PUT`
+  `PUT`
 
 ## Data Parameters
 
