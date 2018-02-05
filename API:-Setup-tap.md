@@ -28,15 +28,7 @@ The tap was configured.
 
 ### Code 401 (UNAUTHORIZED)
 
-Returns an object describing the reason.
-
-**Example**
-
-```json
-{
-  "error": "Unauthorized"
-}
-```
+User not authorized to perform operation.
 
 ### Code 403 (FORBIDDEN)
 
