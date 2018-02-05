@@ -2,11 +2,11 @@ Setup a given tap
 
 ## URL
 
-    `/taps/{id}/setup`
+  `/taps/{id}/setup`
 
 ## Method
 
-    `POST`
+  `POST`
 
 ## Data Parameters
 
