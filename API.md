@@ -8,18 +8,19 @@ This document specifies the Kegerator REST API (v1).
 
 ### Taps
 
-* `GET /taps` - Retrieve the taps
-* `GET /taps/{id}` - Retrieve a tap details
-* `PUT /taps/{id}` - Update a tap (includes setup)
+* [`GET /taps`](./API:-List-taps) - Liss taps
+* [`GET /taps/{id}`](./API:-View-tap-details) - View tap details
+* [`PUT /taps/{id}`](./API:-Edit-tap-details) - Edits tap details
+* [`POST /taps/{id}/setup`](./API:-Setup-tap) - Setup tap
 
 ### Client
 
-* `GET /clients` - Retrieve the clients
+* [`GET /clients`](./API:-List-clients) - List clients
 
 ### Beer
 
-* `GET /beers` - Retrieve the beer types
+* [`GET /beers`](./API:-List-beers) - List beers
 
 ### Kegs
 
-* `GET /kegs` - Retrieve the keg types
+* [`GET /kegs`](./API:-List-kegs) - List kegs
