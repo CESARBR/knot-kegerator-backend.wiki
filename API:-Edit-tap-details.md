@@ -76,6 +76,33 @@ There is a problem with the entity. Returns an object describing the reason.
 
 ```json
 {
-  "error": "\"name\" is required"  
+  "message": "\"name\" is required",
+  "details": {
+      "field": "name",
+      "code": "invalid"
+  }
 }
 ```
+
+**Specification**
+
+The top-level object contains the following fields:
+
+| Field | Type | Optional | Description |
+| - | - | - | - |
+| message | String | N | A human readable message describing the error. |
+| details | Object | N | The details that allow the requester to understand what is wrong. |
+
+The `details` object contains the following fields:
+
+| Field | Type | Optional | Description |
+| - | - | - | - |
+| field | String | N | The field that caused the error. |
+| code | String | N | A code for the error. |
+
+The `code` can be:
+
+| Code | Description |
+| - | - |
+| invalid | The field is not in a valid format or is empty. |
+| missing | The entity pointed the the field doesn't exist. |
