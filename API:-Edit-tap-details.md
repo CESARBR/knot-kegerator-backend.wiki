@@ -14,7 +14,7 @@ An object describing the tap.
 
 | Parameter | Type | Optional | Description |
 | - | - | - | - |
-| name | String | The tap name |
+| name | String | N | The tap name |
 
 ## Success response
 
