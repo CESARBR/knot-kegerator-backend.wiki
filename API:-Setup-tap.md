@@ -14,9 +14,9 @@ An object with setup parameters.
 
 | Field | Type | Optional | Description |
 | - | - | - | - |
-| clientId | UUID | N | The client ID this tap is associated with |
-| beerId | UUID | N | The beer type ID |
-| kegId | UUID | N | The keg type ID |
+| clientId | UUID | N | The client ID this tap is associated with. |
+| beerId | UUID | N | The beer type ID. |
+| kegId | UUID | N | The keg type ID. |
 
 ## Success response
 
@@ -46,6 +46,33 @@ There is a problem with the entity. Returns an object describing the reason.
 
 ```json
 {
-  "error": "\"cliendId\" is required"
+  "message": '"cliendId\" is required',
+  "details": {
+      "field": "clientId",
+      "code": "invalid"
+  }
 }
 ```
+
+**Specification**
+
+The top-level object contains the following fields:
+
+| Field | Type | Optional | Description |
+| - | - | - | - |
+| message | String | N | A human readable message describing the error. |
+| details | Object | N | The details that allow the requester to understand what is wrong. |
+
+The `details` object contains the following fields:
+
+| Field | Type | Optional | Description |
+| - | - | - | - |
+| field | String | N | The field that caused the error. |
+| code | String | N | A code for the error. |
+
+The `code` can be:
+
+| Code | Description |
+| - | - |
+| invalid | The field is not in a valid format or is empty. |
+| missing | The entity pointed the the field doesn't exist. |
