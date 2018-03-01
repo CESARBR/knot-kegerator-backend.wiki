@@ -46,7 +46,7 @@ There is a problem with the entity. Returns an object describing the reason.
 
 ```json
 {
-  "message": '"cliendId\" is required',
+  "message": "\"cliendId\" is required",
   "details": {
       "field": "clientId",
       "code": "invalid"
